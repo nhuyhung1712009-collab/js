@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>
+      Docoment object model
+    </title>
+
+  </head>
+
+
+  <body>
+    <button>
+      cliking
+    </button>
+    <button class = "js-button"> second button </button>
+
+
+    <script>
+      console.log(document.querySelector('button').innerHTML);
+
+      document.querySelector('button').innerHTML = 'changed';
+
+      console.log( document.querySelector('.js-button'));
+
+
+    </script>
+  </body>
+</html>

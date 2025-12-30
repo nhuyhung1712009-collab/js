@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>lesson 10</title>
+    <style>
+      .subcribe-button {
+        border: none;
+        background-color: black;
+        color: white;
+        padding-top: 10px;
+        padding-bottom: 10px;
+        padding-left: 15px;
+        padding-right: 15px;
+        font-weight: bold;
+        border-radius: 30px;
+        cursor: pointer;
+        margin-bottom: 30px;
+      }
+
+      .subcribed-button{
+        background-color: gray;
+        color: black;
+      }
+
+      .cost{
+        font-size: 15px;
+        padding-top: 10px;
+        padding-bottom: 10px;
+        padding-left: 10px;
+        padding-right: 10px;
+        padding: 10px;
+      }
+        .calculate {
+          font-size: 15px;
+          padding-top: 10px;
+          padding-bottom: 10px;
+          padding-left: 10px;
+          padding-right: 10px;
+          background-color: rgb(40, 238, 40);
+          border: none;
+          cursor: pointer;
+          padding: 12px 13px;
+        }
+
+      body {
+        font-family: arial;
+
+      }
+    </style>
+  </head>
+
+  <body>
+    <p>Youtube subribe button</p>
+    <button class="js-subcribe subcribe-button " 
+    onclick="
+    subcribeb();">subcribe</button>
+
+    <p>Rock Paper Scissors</p>
+    <p>Amzon Shipping Calculator</p>
+
+    <p>Orders under $40 = +$10 shipping.</p>
+    <p>Orders over $40 = FREE shipping.</p>
+    <input placeholder="cost of order" class="js-cost cost" onkeydown="console.log('Typing')">
+    <button
+    class="calculate"
+     onclick="
+    calculate_amount();
+    ">Calculate</button>
+    <p class="js-amount"></p>
+
+
+    <script>
+      function subcribeb(click){
+      const sub = document.querySelector('.js-subcribe');
+      if (sub.innerHTML === 'subcribe') 
+      {
+        sub.innerHTML = 'subcribed';
+        sub.classList.add('subcribed-button');
+      } 
+      else {
+        sub.innerHTML ='subcribe';
+        sub.classList.remove('subcribed-button');
+      }
+      }
+
+      function calculate_amount() {
+        let cost = document.querySelector('.js-cost');
+        let amount = Number(cost.value);
+        if ( amount<=40) {
+          amount = amount + 10;
+        }
+
+        document.querySelector('.js-amount').innerHTML = `$ ${amount}`;
+        
+      }
+
+
+    </script>
+  </body>
+</html>

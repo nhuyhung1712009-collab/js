@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Iu an: Variables</title>
+        <style>
+          
+        </style>
+    </head>
+    <body>
+      <!--
+        this is a comment for html
+      -->
+      <!--
+        `use for a string + ${}`
+      -->
+        <button
+          onclick="
+          console.log('Cart quantity: ' + vari1 );"
+        >Show Quantity
+        </button>
+        <button onclick="
+        console.log('Cart Quantity: ' + (vari1+=1));">
+        Add to cart</button>
+        <button onclick="
+          console.log(`Cart Quantity: ${vari1+=2}`)"> 
+          +2</button>
+        <button onclick="
+          console.log(`Cart Quantity: ${vari1+=3}`)"> 
+          +3</button>
+        <button onclick="
+          console.log(`Cart Quantity: ${vari1+=4}`)"> 
+          +4</button>
+        <button onclick="
+          console.log(`Cart Quantity: ${vari1+=5}`)"> 
+          +5</button>
+        <button onclick="
+          console.log(`Cart Quantity: ${vari1-=2}`)"> 
+          -2</button>
+        <button onclick="
+          console.log(`Cart Quantity: ${vari1-=3}`)"> 
+          -3</button>
+        <button onclick="
+          vari1 = 0;
+          console.log('Cart was reset');
+          console.log(`Cart Quantity: ${vari1}`)"> 
+          Reset Cart</button>
+        
+        <script>
+          // this is a javascript
+          // this code created a popup when refresh the page
+          /* 3 Ways cho create a variable
+            let : announce a variable
+            const : specific variable that cant be changed
+            var : same let but not used in new javascript
+                cause that anounce the string
+          */
+          // typeof : excute the type of data
+
+          let variable1 = 17;
+          console.log(variable1);
+          let calculation = 32 + 2;
+          console.log(calculation);
+          let message = 'iu';
+          console.log(message + ' em'); console.log(';');
+
+          variable1 = 34;
+          console.log(variable1);
+          let vari1 = 0;
+          
+          
+        </script>
+    </body>
+</html>

@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>
+      yeu An
+    </title>
+
+  </head>
+
+
+  <body>
+    <p>
+      Rock Paper Scissors
+    </p>
+    <button 
+      onclick="
+      const com = Math.random();
+      if(com >= 0 && com<= 0.3){
+        console.log('computer choice: scissors');
+        alert('You picked rock.Computer picked scissors.You win!')
+      }
+      else if(com > 0.3 && com <=0.6){
+        console.log('computer choice: paper');
+        alert('You picked rock.Computer picked paper.You lose!')
+      }
+      else if(com >0.6 && com<=1 ){
+        console.log('computer choice: rock');
+        alert('You picked rock.Computer picked rock.Tie!')
+
+      }
+      "> 
+
+      Rock
+    </button>
+    <button 
+    onclick="
+      const com = Math.random();
+      if(com >= 0 && com<= 0.3){
+          console.log('computer choice: scissors');
+          alert('You picked paper.Computer picked scissors.You lose!')
+        }
+        else if(com > 0.3 && com <=0.6){
+          console.log('computer choice: paper');
+          alert('You picked paper.Computer picked paper.Tie!')
+        }
+        else if(com >0.6 && com<=1 ){
+          console.log('computer choice: rock');
+          alert('You picked paper.Computer picked rock.You win!')
+
+      }">
+    Paper
+    </button>
+    <button 
+      onclick=
+      "const com2 = Math.random();
+      if(com2 >= 0 && com2<= 0.3){
+          console.log('computer choice: scissors');
+          alert('You picked scissors.Computer picked scissors.Tie!')
+        }
+        else if(com2 > 0.3 && com2 <=0.6){
+          console.log('computer choice: paper');
+          alert('You picked scissors.Computer picked paper.You win!')
+        }
+        else if(com2 >0.6 && com2<=1 ){
+          console.log('computer choice: rock');
+          alert('You picked scissors.Computer picked rock.You lose!')
+
+      }
+      ">
+    Scissors
+    </button>
+
+
+    <script>
+
+    </script>
+  </body>
+</html>

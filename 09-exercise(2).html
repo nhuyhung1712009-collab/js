@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+  <head>
+
+  </head>
+
+  <body>
+    <button>9a</button>
+    <button class="button2">9b</button>
+
+    <button onclick="choice('heads')">heads</button>
+    <button onclick=" choice('tails')">tails</button>
+
+    <p class="js-choose"></p>
+
+    <input class="name" placeholder="Name" onkeydown="console.log(event.key);
+    if (event.key === 'Enter'
+    ) { namesubmit();
+      
+    }"
+    >
+    <button onclick="namesubmit();">submit</button>
+
+    <p class="js-name"></p>
+
+    <script>
+      
+     console.log( document.querySelector('button'));
+    document.querySelector('.button2').innerHTML = '9b done';
+
+    function choice(luachon){
+      if (luachon === 'heads') {
+        document.querySelector('.js-choose').innerHTML = 'you chose heads';
+      }
+      else if (luachon === 'tails') {
+        document.querySelector('.article-choose').innerHTML = 'you chose tails';
+      }
+
+    }
+
+    function namesubmit(){
+      const nameuser = document.querySelector('.name').value;
+      document.querySelector('.js-name').innerHTML = `Your name is: ${nameuser}`;
+    }
+
+    </script>
+  </body>
+</html>

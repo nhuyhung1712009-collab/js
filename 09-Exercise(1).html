@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>DOM:exercises (aniu)</title>
+
+  </head>
+
+  <body>
+    <p>Youtube subribe button</p>
+    <button class="subcribe" 
+    onclick="
+    subcribeb();">subcribe</button>
+
+    <p>Rock Paper Scissors</p>
+    <p>Amzon Shipping Calculator</p>
+
+    <p>Orders under $40 = +$10 shipping.</p>
+    <p>Orders over $40 = FREE shipping.</p>
+    <input placeholder="cost of order" class="js-cost" onkeydown="console.log('Typing')">
+    <button onclick="
+    calculate_amount();
+    ">Calculate</button>
+    <p class="js-amount"></p>
+
+
+    <script>
+      function subcribeb(click){
+      const sub = document.querySelector('.subcribe');
+      if (sub.innerHTML === 'subcribe') 
+      {
+        sub.innerHTML = 'subcribed';
+      } 
+      else {
+        sub.innerHTML ='subcribe';
+      }
+      }
+
+      function calculate_amount() {
+        let cost = document.querySelector('.js-cost');
+        let amount = Number(cost.value);
+        if ( amount<=40) {
+          amount = amount + 10;
+        }
+
+        document.querySelector('.js-amount').innerHTML = `$ ${amount}`;
+        
+      }
+
+
+    </script>
+  </body>
+</html>

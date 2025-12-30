@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>08:Exercise(aniu)</title>
+
+
+  </head>
+
+
+
+  <body>
+
+
+    <script>
+      const backetball ={
+        name: 'Basketball',
+        price: 2095,
+      }
+      const product1 = {
+        name: 'ln',
+        price: 171
+
+      }
+      const product2 = {
+        name: 'manga',
+        price: 34
+        
+      }
+      console.log(backetball.name);
+      console.log(backetball.price + ' cents');
+      backetball.price = 2595;
+      console.log(backetball.price + ' cents');
+      backetball.delivery = '3days';
+      console.log(backetball.delivery);
+      function compare(product1,product2){
+        
+        if (product1.price < product2.price) {
+          console.log(product2.price);
+        }
+        else {
+          console.log(product1);
+        }
+
+      }
+      function issameproduct(product1,product2){
+      const compare =   product1.price == product2.price ? true : false;
+      console.log(compare);
+      }
+      compare(product1,product2);
+      issameproduct(product1,product2);
+      let mornin = 'Goodmonin Aniu';
+      let love = 'iuan ';
+      const upper = mornin.toUpperCase();
+      const lower = mornin.toLowerCase();
+      console.log(upper);
+      console.log(lower);
+      console.log(love .repeat(2));
+    </script>
+  </body>
+</html>

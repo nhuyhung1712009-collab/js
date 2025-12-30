@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>function: 05variable(updated)</title>
+        <style>
+          
+        </style>
+    </head>
+
+
+    
+    <body>
+      <!--
+        this is a comment for html
+      -->
+      <!--
+        `use for a string + ${}`
+      -->
+        <button
+          onclick="
+          console.log(`Cart quantity: ${value}`);"
+        >Show Quantity
+        </button>
+        <button onclick="
+          UpdateQuantity(1);">
+        Add to cart</button>
+        <button onclick="
+          UpdateQuantity(2);"> 
+          +2</button>
+        <button onclick="
+          UpdateQuantity(3);"> 
+          +3</button>
+        <button onclick="
+          UpdateQuantity(4);"> 
+          +4</button>
+        <button onclick="
+          UpdateQuantity(5);"> 
+          +5</button>
+        <button onclick="
+          UpdateQuantity(-2);"> 
+          -2</button>
+        <button onclick="
+          UpdateQuantity(-3);"> 
+          -3</button>
+
+        <button onclick="
+          console.log('Your cart was reset');
+          value = 0;
+          console.log(`Cart quantity: ${value}`);
+        "> 
+          Reset Cart</button>
+        
+        <script>
+          // this is a javascript
+          // this code created a popup when refresh the page
+          /* 3 Ways cho create a variable
+            let : announce a variable
+            const : specific variable that cant be changed
+            var : same let but not used in new javascript
+                cause that anounce the string
+          */
+          // typeof : excute the type of data
+          
+          let variable1 = 17;
+          console.log(variable1);
+          let calculation = 32 + 2;
+          console.log(calculation);
+          let message = 'iu';
+          console.log(message + ' em'); console.log(';');
+
+          variable1 = 34;
+          console.log(variable1);
+
+          
+          var value = 0;
+
+
+          function UpdateQuantity(cost){
+            if (value + cost > 10) {
+              alert('Your cart is full now');
+              return;
+            }
+            
+            if (value + cost <0) {
+              alert('Your cart dont have enough item');
+              return;
+            }
+            
+              value += cost;
+              console.log(`Cart quantity: ${value}`);
+            
+          }
+        </script>
+    </body>
+</html>

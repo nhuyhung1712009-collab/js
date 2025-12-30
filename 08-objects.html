@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>objects: hbg</title>
+  </head>
+
+
+
+  <body>
+
+
+
+    <script>
+      const an_iu = {
+        name: 'an',
+        school: 'hai_ba_trung',
+        age: 163,
+        class: '11A1'
+      }
+
+      const hubg= {
+        name: 'hung',
+        'age': 16,
+        career: {
+          jobs: 'iot learner',
+          location : 'VietNam'
+        },
+        fun: function function1(){
+          console.log(`Hy ${an_iu.name}`);
+        }
+      }
+
+      console.log(an_iu.name);
+      console.log(an_iu.class);
+      console.log(an_iu.school);
+
+      an_iu.name = 'tam_an';
+      console.log(an_iu);
+
+      an_iu.weight = 60;
+      console.log(an_iu);
+
+      delete an_iu.weight;
+      console.log(an_iu);
+
+      console.log(hubg['age']);
+      console.log(hubg.career.jobs);
+      hubg.fun();
+      console.log( JSON.stringify(an_iu));
+
+      const jsonstring = JSON.stringify(an_iu);
+      console.log(JSON.parse(jsonstring));
+
+    </script>
+  </body>
+</html>
